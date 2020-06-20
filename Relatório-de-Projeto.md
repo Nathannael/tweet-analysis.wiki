@@ -10,8 +10,7 @@ O twitter é uma grande fonte de informação. Os usuários são bastante ativos
 
 ## 1.2 Escopo
 
-Dadas chaves de pesquisa como hashtags e palavras relevantes a uma empresa, o projeto deve montar um dashboard com informações relevantes como quantidade de tweets redigidos no período e palavras mais utilizadas.
-Utilizando o Tweepy, biblioteca Python que possibilita acessar a API do Twitter, é possível realizar a coleta dos tweets que estão relacionados às hashtags e palavras-chaves informadas.
+Dadas chaves de pesquisa como _hashtags_ e palavras relevantes a uma empresa, o projeto deve montar um _dashboard_ com informações relevantes como quantidade de tweets redigidos no período e palavras mais utilizadas. Utilizando o [Tweepy](http://docs.tweepy.org/en/latest/), biblioteca Python que possibilita acessar a API do Twitter, é possível realizar a coleta dos tweets que estão relacionados às _hashtags_ e palavras-chaves informadas.
 
 Com os tweets coletados, os dados são limpos e tratados para possibilitar uma análise mais assertiva. A análise dos dados pode ser adaptada de acordo com as necessidades do usuário, de forma a conseguir extrair as informações que promovam maior impacto no negócio.
 
@@ -27,13 +26,13 @@ O time é composto por Felipe Carvalhedo, Matheus Carvalho, Nathannael Morais e 
 
 # 2. Aquisição e compreensão de dados
 
-Os dados brutos são coletados diretamente da API do twitter. O acesso é feito com o uso do Tweepy. Por meio dessa biblioteca, é possível realizar a coleta dos tweets mais recentes por meio das duas formas disponibilizadas pela rede social: através de HTTP e de fluxo de dados (streaming). Como o objetivo da aplicação é trazer esses dados em tempo real, conforme os tweets são enviados à plataforma, o método de aquisição escolhido foi o de streaming.
+Os dados brutos são coletados diretamente da API do twitter. O acesso é feito com o uso do Tweepy. Por meio dessa biblioteca, é possível realizar a coleta dos tweets mais recentes por meio das duas formas disponibilizadas pela rede social: através de HTTP e de fluxo de dados (_streaming_). Como o objetivo da aplicação é trazer esses dados em tempo real, conforme os tweets são enviados à plataforma, o método de aquisição escolhido foi o de _streaming_.
 
 A aplicação deve ser registrada junto ao Twitter, que por sua vez emite chaves criptografadas que podem ser utilizadas para a autenticação no serviço. Utilizando o Tweepy, é possível utilizar essas chaves para realizar a conexão.
 
-O Tweepy também possui classes específicas para a implementação do stream de dados. É possível criar Listeners que herdam da classe padrão da biblioteca, e neles já é possível especificar o que será feito no recebimento de cada tweet. No caso da nossa aplicação, cada tweet recebido é tratado utilizando o spaCy, biblioteca especializada no processamento de linguagem natural.
+O Tweepy também possui classes específicas para a implementação do stream de dados. É possível criar _Listeners_ que herdam da classe padrão da biblioteca, e neles já é possível especificar o que será feito no recebimento de cada tweet. No caso da nossa aplicação, cada tweet recebido é tratado utilizando o [spaCy](https://spacy.io/api/doc), biblioteca especializada no processamento de linguagem natural.
 
-Por fim, a aplicação cria uma instância do Listener personalizado criado e passa o parâmetro desejado para a pesquisa. A partir desse momento, o código do Tweepy faz sua parte no processamento, chamando nossa função de tratamento para cada tweet novo.
+Por fim, a aplicação cria uma instância do _Listener_ personalizado criado e passa o parâmetro desejado para a pesquisa. A partir desse momento, o código do Tweepy faz sua parte no processamento, chamando nossa função de tratamento para cada tweet novo.
 
 # 3. Modelagem
 
