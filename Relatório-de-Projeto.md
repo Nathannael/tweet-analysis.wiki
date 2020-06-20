@@ -51,7 +51,7 @@ No final de cada uma dessas funções, um arquivo JSON é criado para que sejam 
 Após terminado o tratamento dos dados, a função retorna a _stream_ para o método principal, que utilizará os arquivos JSON para formatar os gráficos na tela utilizando um _framework_ baseado no Plotly chamado [Dash](https://dash.plotly.com/introduction). A principal função do Dash é de associar interfaces de usuário ao código Python, permitindo que todas as suas funcionalidades sejam facilmente executadas em um servidor _web_.
 
 ![Frequência de Substantivos](https://i.imgur.com/bJW7gDM.jpg)
-Frequência de Substantivos
+<p style="text-align: center;">Frequência de Substantivos</p>
 
 ![Frequência de Fontes](https://i.imgur.com/hwcsOEw.jpg)
 
