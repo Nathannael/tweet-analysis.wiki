@@ -1,8 +1,8 @@
 Relatório de projeto final da após graduação de **Especialização em Ciência de Dados e Inteligência de Negócios.**
 
-#1.  Entendimento do negócio
+# 1.  Entendimento do negócio
 
-###1.1 Definição de Problema
+### 1.1 Definição de Problema
 
 Este trabalho foca no processamento em tempo real de mensagens compartilhadas na rede social Twitter, daqui em diante referidas como tweets.
 
